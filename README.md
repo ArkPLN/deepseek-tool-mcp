@@ -104,14 +104,16 @@ pnpm verify
 
 Without an API key it runs offline checks (tool registration and input validation); with `DEEPSEEK_API_KEY` set it additionally performs one live search call.
 
-## Publish to npmjs
+## Publish
+
+Releases are published automatically. Bump `version` in `package.json`, merge to `master`, then push a matching tag:
 
 ```bash
-pnpm build
-npm publish
+git tag v1.1.2
+git push origin v1.1.2
 ```
 
-Only `dist` and the README files are published. After publishing, start it with `npx deepseek-tool-mcp`.
+The `publish` workflow then typechecks, builds, and publishes to npmjs via trusted publishing (no OTP needed). The tag must match the version in `package.json`, otherwise the workflow fails. Manual publishing with `pnpm build && pnpm publish` still works but requires an OTP.
 
 ## License
 
