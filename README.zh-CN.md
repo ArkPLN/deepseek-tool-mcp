@@ -18,6 +18,14 @@ DeepSeek 工具 MCP 服务：网页搜索、网页抓取、OCR、语音合成（
 
 [English](./README.md)
 
+## Add MCP to your Agent
+
+复制下面的提示词，让你的 Agent 帮你安装 `deepseek-tool-mcp`（一键接入）。
+
+```text
+使用 npx deepseek-tool-mcp@latest 帮我配置好 MCP 并注册到我的 Agent 中。如果我没有 DeepSeek 的 Key，请引导我去 https://platform.deepseek.com/ 注册 DeepSeek API。
+```
+
 ## 工具列表
 
 | 工具 | 说明 |
@@ -85,14 +93,6 @@ HTTP 模式（以 Streamable HTTP 接入）：
 
 ```bash
 TRANSPORT=http PORT=3000 DEEPSEEK_API_KEY=sk-... node dist/index.js
-```
-
-## Add MCP to your Agent
-
-复制下面的提示词，让你的 Agent 帮你安装 `deepseek-tool-mcp`（一键接入）。
-
-```text
-使用 npx deepseek-tool-mcp@latest 帮我配置好 MCP 并注册到我的 Agent 中。如果我没有 DeepSeek 的 Key，请引导我去 https://platform.deepseek.com/ 注册 DeepSeek API。
 ```
 
 ## 校验
