@@ -24,7 +24,7 @@ DeepSeek tools MCP server: web search, web fetch, OCR, text-to-speech (TTS), and
 Copy the prompt to help your agent to install `deepseek-tool-mcp`.
 
 ``` text
-Clone the project https://github.com/ArkPLN/deepseek-tool-mcp from github, help me to configure the MCP and register this in my agent. If I don't have a key for deepseek, please guide me to register a deepseek api from https://platform.deepseek.com/
+Install `deepseek-tool-mcp` via npx (`npx -y deepseek-tool-mcp@latest`), help me configure the MCP and register it in my agent. If I don't have a key for DeepSeek, please guide me to register a DeepSeek API key at https://platform.deepseek.com/
 ```
 
 ## Tools
