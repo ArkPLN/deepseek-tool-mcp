@@ -1,6 +1,6 @@
 {
   "name": "deepseek-tool-mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "DeepSeek 工具 MCP 服务：网页搜索、网页抓取、OCR、语音合成（TTS）、语音识别（ASR）。",
   "main": "dist/index.js",
   "bin": {
@@ -32,14 +32,6 @@
   "engines": {
     "node": ">=20"
   },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.25.1",
-      "onFail": "download"
-    }
-  },
-  "packageManager": "pnpm@12.25.1",
   "type": "module",
   "dependencies": {
     "@modelcontextprotocol/server": "^2.4.0",
