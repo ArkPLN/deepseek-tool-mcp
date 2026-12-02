@@ -2,6 +2,10 @@
   "name": "deepseek-tool-mcp",
   "version": "1.1.2",
   "description": "DeepSeek 工具 MCP 服务：网页搜索、网页抓取、OCR、语音合成（TTS）、语音识别（ASR）。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArkPLN/deepseek-tool-mcp.git"
+  },
   "main": "dist/index.js",
   "bin": {
     "deepseek-tool-mcp": "dist/index.js"

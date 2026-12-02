@@ -103,14 +103,16 @@ pnpm verify
 
 无 API Key 时执行离线校验（工具注册与参数校验）；设置 `DEEPSEEK_API_KEY` 后追加一次真实搜索调用。
 
-## 发布到 npmjs
+## 发布
+
+发版全自动。改 `package.json` 里的版本号，合入 `master` 后打同名 tag 并推送：
 
 ```bash
-pnpm build
-npm publish
+git tag v1.1.2
+git push origin v1.1.2
 ```
 
-发布内容仅包含 `dist` 与 README 文件，安装后可通过 `npx deepseek-tool-mcp` 启动。
+`publish` 工作流随后自动做类型检查、构建并经 trusted publishing 发到 npmjs（不需要 OTP）。tag 必须和 `package.json` 里的版本号一致，否则工作流会失败。手动 `pnpm build && pnpm publish` 依然可用，但需要 OTP。
 
 ## License
 
