@@ -8,7 +8,7 @@ import { ttsCallback, ttsToolConfig } from './lib/tools/tts';
 import { webFetchCallback, webFetchToolConfig } from './lib/tools/webFetch';
 import { webSearchCallback, webSearchToolConfig } from './lib/tools/webSearch';
 
-const SERVER_VERSION = '1.1.2';
+const SERVER_VERSION = '1.2.0';
 
 function createServer() {
   const server = new McpServer({

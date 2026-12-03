@@ -29,16 +29,33 @@ Install `deepseek-tool-mcp` via npx (`npx -y deepseek-tool-mcp@latest`), help me
 
 ## Tools
 
-| Tool | Description |
-| --- | --- |
-| `deepseek_web_search` | Search live web pages by keyword, returns titles, links, and summaries |
-| `deepseek_web_fetch` | Fetch a single web page, returns its content as Markdown |
-| `deepseek_ocr` | Recognize text in PDF / Word / PowerPoint / images, returns per-page results |
-| `deepseek_tts` | Convert text to natural speech, returns audio (full-segment synthesis) |
-| `deepseek_asr` | Transcribe an audio file to text |
+| Tool | Description | Skill reference |
+| --- | --- | --- |
+| `deepseek_web_search` | Search live web pages by keyword, returns titles, links, and summaries | `skills/deepseek-tool/references/web-search.md` |
+| `deepseek_web_fetch` | Fetch a single web page, returns its content as Markdown | `skills/deepseek-tool/references/web-fetch.md` |
+| `deepseek_ocr` | Recognize text in PDF / Word / PowerPoint / images, returns per-page results | `skills/deepseek-tool/references/ocr.md` |
+| `deepseek_tts` | Convert text to natural speech, returns audio (full-segment synthesis) | `skills/deepseek-tool/references/tts.md` |
+| `deepseek_asr` | Transcribe an audio file to text | `skills/deepseek-tool/references/asr.md` |
 
 OCR and ASR take files as `fileBase64` (data URL prefix supported) plus `fileName` (keep the extension).
 TTS returns MCP audio content (`audio/wav` or `audio/pcm`).
+
+## Use as an agent skill
+
+This repo ships `skills/deepseek-tool/SKILL.md` in the standard agent-skills layout.
+
+From GitHub:
+
+```bash
+npx skills add arkpln/deepseek-tool-mcp --skill deepseek-tool
+```
+
+From an installed npm package:
+
+```bash
+npm install deepseek-tool-mcp
+npx skills sync -y
+```
 
 ## Environment variables
 

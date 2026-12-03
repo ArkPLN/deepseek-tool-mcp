@@ -1,6 +1,6 @@
 {
   "name": "deepseek-tool-mcp",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "description": "DeepSeek 工具 MCP 服务：网页搜索、网页抓取、OCR、语音合成（TTS）、语音识别（ASR）。",
   "repository": {
     "type": "git",
@@ -12,6 +12,7 @@
   },
   "files": [
     "dist",
+    "skills/**/*",
     "README.md",
     "README.zh-CN.md",
     "assets/banner.png"

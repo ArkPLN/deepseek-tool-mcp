@@ -28,16 +28,33 @@ DeepSeek 工具 MCP 服务：网页搜索、网页抓取、OCR、语音合成（
 
 ## 工具列表
 
-| 工具 | 说明 |
-| --- | --- |
-| `deepseek_web_search` | 按关键词搜索实时网页，返回标题、链接与摘要 |
-| `deepseek_web_fetch` | 抓取单个网页，以 Markdown 返回正文 |
-| `deepseek_ocr` | 识别 PDF / Word / PowerPoint / 图片中的文字，按页返回 |
-| `deepseek_tts` | 文字转语音，返回音频（整段合成） |
-| `deepseek_asr` | 音频文件转写为文字 |
+| 工具 | 说明 | Skill 引用 |
+| --- | --- | --- |
+| `deepseek_web_search` | 按关键词搜索实时网页，返回标题、链接与摘要 | `skills/deepseek-tool/references/web-search.md` |
+| `deepseek_web_fetch` | 抓取单个网页，以 Markdown 返回正文 | `skills/deepseek-tool/references/web-fetch.md` |
+| `deepseek_ocr` | 识别 PDF / Word / PowerPoint / 图片中的文字，按页返回 | `skills/deepseek-tool/references/ocr.md` |
+| `deepseek_tts` | 文字转语音，返回音频（整段合成） | `skills/deepseek-tool/references/tts.md` |
+| `deepseek_asr` | 音频文件转写为文字 | `skills/deepseek-tool/references/asr.md` |
 
 OCR 与 ASR 的文件参数为 `fileBase64`（支持 data URL 前缀）加 `fileName`（保留扩展名）。
 TTS 返回 MCP 音频内容（`audio/wav` 或 `audio/pcm`）。
+
+## 作为 Agent Skill 使用
+
+本仓库自带标准布局的 `skills/deepseek-tool/SKILL.md`。
+
+从 GitHub 安装：
+
+```bash
+npx skills add arkpln/deepseek-tool-mcp --skill deepseek-tool
+```
+
+从已安装的软件包同步：
+
+```bash
+npm install deepseek-tool-mcp
+npx skills sync -y
+```
 
 ## 环境变量
 
